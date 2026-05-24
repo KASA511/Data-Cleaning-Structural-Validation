@@ -1,0 +1,27 @@
+# =================================================================
+# Git Ignore Configuration - VirtualWorks Analytics Repository
+# =================================================================
+
+# Ignore temporary local or large datasets (Prevents GitHub upload locks)
+*.csv
+*.xlsx
+*.json
+*.sqlite
+*.db
+
+# Python bytecode, environments and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# System files & local visual exports
+.DS_Store
+Thumbs.db
+*.png
+*.jpg
+*.html
